@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "hexo generate",
+    "build": "hexo generate && pnpm dlx pagefind --site public",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server"
@@ -22,6 +22,7 @@
     "hana-img-viewer": "^1.2.3",
     "hexo": "7.3.0",
     "hexo-algoliasearch": "2.0.1",
+    "hexo-deployer-git": "^4.0.0",
     "hexo-feed": "1.1.2",
     "hexo-fs": "5.0.0",
     "hexo-generator-archive": "^2.0.0",

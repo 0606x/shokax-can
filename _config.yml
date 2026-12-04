@@ -3,17 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: ShokaX Can
-subtitle: ''
-description: ''
-keywords:
-author: John Doe
-language: zh-cn
+title: Ruoxian's Blog
+subtitle: 'A quiet monologue from an island of my own.'
+description: 'BNU CS Student'
+keywords: 计算机, 学生, 个人博客
+author: Alan King
+language: zh-CN
 timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://0606x.github.io
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -101,7 +101,9 @@ theme: shokax
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
-  type: ''
+  type: git
+  repo: https://github.com/0606x/0606x.github.io.git
+  branch: main
 
 feed:
   limit: 20
