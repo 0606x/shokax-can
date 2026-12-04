@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="title desc">
-<title id="title">辐条的局部截面示意</title><desc id="desc">左边为散放的高斯；右边为沿圆形截面排布并以箭头指向外侧的高斯。示意图，不是实验结果。</desc>
+<title id="title">辐条的局部截面示意</title><desc id="desc">左边为散放的高斯；右边为沿圆形截面排布并以箭头指向外侧的高斯。概念示意图。</desc>
 <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#286b65"/></marker></defs>
 <rect width="920" height="420" rx="20" fill="#f6f2e9"/>
 <g fill="#263433" font-family="system-ui, sans-serif"><text x="43" y="57" font-size="29" font-weight="650">一根辐条的局部截面</text><text x="43" y="88" font-size="16" fill="#4b5754">两种高斯分布的概念示意</text></g>
