@@ -158,7 +158,7 @@ $$
 
 ![PAM 投影前后的空置率分布与局部网格](https://diego1401.github.io/BlobsToSpokesWebsite/static/images/refinement_figure.jpg)
 
-*图 3：PAM 细化前后的局部网格与空置率分布。来源：Gomez 等，[论文 Figure 10](https://arxiv.org/html/2604.07337v1#A3.F10)及作者项目页。*
+*图 3：PAM 细化前后的局部网格与空置率分布。来源：Gomez 等，[论文 Figure 10](https://arxiv.org/html/2604.07337v1#Pt0.A3.F10)及作者项目页。*
 
 图的两部分用了不同场景：局部网格是 Truck；投影前后空置率的分布来自 Ignatius，作者采样了三百万点并迭代十次。分布更靠近 0.5 说明顶点更贴合**当前**等值面；它不单独衡量等值面距离真实物体有多近。这个区别对复现实验很实用。把同一份 checkpoint 交给两种提取器，就能观察离散采样的影响。若两种网格都在同一根杆上出现了一样的断点，才值得回过头检查训练阶段是否缺了观测或表面先验。
 
